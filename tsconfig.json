@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+
+    /* ===== Organisation du projet ===== */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* ===== Environnement JavaScript ===== */
+    "target": "es2020",
+    "module": "commonjs",
+    "types": ["node"],
+
+    /* ===== Interopérabilité ===== */
+    "esModuleInterop": true,
+
+    /* ===== Typage strict (très important) ===== */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* ===== Debug et compilation ===== */
+    "sourceMap": true,
+    "skipLibCheck": true
+  }
+}
